@@ -15,6 +15,10 @@
 3. 编辑 `RootLab-KernelSU-API37.ini`，确保 `path=` 指向 `.avd` 目录的实际绝对路径。
 4. 在 Android Studio → Device Manager 中即可看到该设备并启动。
 
+> ⚠️ **导入提示**：`RootLab-KernelSU-API37.ini` 中的 `path=` 记录的是打包时的绝对路径（`D:\Android\avd\...`），
+> 与你本机环境必然不一致。导入后如果 Device Manager 不显示该设备或启动报错，请先检查并修正 `.ini` 中的 `path=`
+> 和 `path.rel=`，使其指向 `.avd` 目录在你本机的实际位置，再重新打开 Device Manager。
+
 ## 说明
 
 - 镜像为**干净系统**（已移除实验应用与第三方输入法），首次启动即为初始状态。
